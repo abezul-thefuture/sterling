@@ -1,30 +1,59 @@
 {
   "expo": {
-    "name": "SHmobile",
-    "slug": "SHmobile",
+    "name": "Sterling Hollow",
+    "slug": "shmobile",
+    "scheme": "shmobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/shlogoicononly.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/shlogoicononly.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.shmobile",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library so you can choose photos to upload or share.",
+        "NSCameraUsageDescription": "This app needs access to your camera to take new photos."
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/shlogoicononly.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.shmobile"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/shlogoicononly.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "This app needs access to your photo library so you can choose photos to upload or share.",
+          "cameraPermission": "This app needs access to your camera to take new photos."
+        }
+      ],
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "supabaseUrl": "https://tsqwumavsxwnpbmfpist.supabase.co",
+      "supabasePublishableKey": "sb_publishable_AhHg_VE9cg69ND_B7htt7w_jJB5greG",
+      "supabaseSecretKey": "sb_secret_1x0bfvpf1Rt0jDKAZ0MXRg_N0m8x6en",
+      "rentCastSterlingApiKey": "fe2887c87cd84eeba4b7829b12c4d632",
+      "mapboxPublicApiKey": "pk.eyJ1IjoiamVmZ3Jvd3p6IiwiYSI6ImNtb2tjNGYxbTA1enUydHBwaGtnbXBpdnAifQ.culnnZxzufBCMa0GxBjQ7w",
+      "realEstateApiSecretKey": "TEST-23c5-094f-113f-6b25d4560c34",
+      "realEstateApiPublicKey": "TEST-b1ff-7c84-5615-59247586a688"
     }
   }
 }
